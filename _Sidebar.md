@@ -1,7 +1,7 @@
 <h1>👊Category</h1>
   <ul>
-    <li href=https://github.com/codeit-sprint-team1/project/wiki/Ground-Rule>Ground Rule</li>
-    <li href=https://github.com/codeit-sprint-team1/project/wiki/Home>Home</li>
+    <li><a href="https://github.com/codeit-sprint-team1/project/wiki/Ground-Rule">Ground Rule</a></li>
+    <li href="https://github.com/codeit-sprint-team1/project/wiki/Home">Home</li>
   </ul>
 <details>
   <summary>📝회의록</summary>
