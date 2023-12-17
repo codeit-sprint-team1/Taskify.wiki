@@ -32,6 +32,6 @@
 3. 팀원의 PR이 올라오면 최대한 빠르게 확인한다.
 4. 모든 PR에 간단하게라도 코드리뷰를 남긴다.
 
-# Merge 규칙
+## Merge 규칙
 1. Approve가 1명 이상일 때 merge 한다.
 2. 모든 merge는 `squash and merge`로 한다.
