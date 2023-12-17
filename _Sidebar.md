@@ -1,7 +1,7 @@
 <h1>Introduction</h1>
  <ul>
-  <li>👨‍👨‍👧‍👧<a href="https://github.com/codeit-sprint-team1/Taskify/wiki#멤버-소개">멤버소개</a></li>
   <li>⭐️<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/Taskify-소개">Taskify 소개</a></li>
+  <li>👨‍👨‍👧‍👧<a href="https://github.com/codeit-sprint-team1/Taskify/wiki#멤버-소개">멤버 소개</a></li>
  </ul>
 <h1>개발 문서</h1>
   <ul>
