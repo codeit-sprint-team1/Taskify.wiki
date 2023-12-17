@@ -1,13 +1,8 @@
-Welcome to the project wiki!
+#Taskify 소개
+칸반보드를 활용한 일정 정리 서비스
 
-# This is h1
-## This is h2
-### This is h3
+#Taskify가 해결하는 문제
+??
 
-* This is bullet
-1. This is number
-> This is ...tab?
-
-
-***
-line
+#Taskify가 문제를 해결한 방식
+??
