@@ -1,11 +1,11 @@
-# Git Branch 전략
+## Git Branch 전략
 | 브랜치 | 역할 | 규칙 |
 | -- | -- | -- |
 | main | 배포 | 사용자들에게 배포하는 버전을 관리한다.<br> develop 브랜치에서 `merge`한다. 
 | develop | 공동 개발 | 기능, 버그 수정 등 주요 기록들이 모여있다. <br> feature 브랜치에서 `merge`한다.
 | feature | 기능 구현 | 이슈 별로 브랜치를 생성한다. <br> 브랜치명은 `feature/{기능이름}-{상세내용}` <br> `merge` 후에 자동 삭제된다. 
 
-# Commit Message 컨벤션
+## Commit Message 컨벤션
 | 타입 | 용도 |
 | -- | -- |
 | feat | 새로운 기능 추가 |
@@ -24,7 +24,7 @@
 - type은 영어 소문자로, subject 텍스트는 한글로 작성합니다.
 
 
-# Pull Request 규칙
+## Pull Request 규칙
 1. PR은 모든 내용을 채워서 올린다.
     - PR 메시지는 템플릿에 맞춰서 올린다.
     - Assignees(본인), Reviewers(팀원 모두), Label을 모두 선택한다.
