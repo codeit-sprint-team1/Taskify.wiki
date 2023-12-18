@@ -1,13 +1,13 @@
 <h2>Introduction</h2>
 ⭐️<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/Taskify-소개"> Taskify 소개</a><br>
-👨‍👨‍👧‍👧<a href="https://github.com/codeit-sprint-team1/Taskify/wiki#멤버-소개"> 멤버 소개</a>
+👨‍👨‍👧‍👧<a href="https://github.com/codeit-sprint-team1/Taskify/wiki#멤버-소개"> 멤버 소개</a><br>
 
 <h2>개발 문서</h2>
-📚<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/사용-라이브러리와-이유"> 사용 라이브러리와 이유</a>
-🔡<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/코드-컨벤션"> 코드 컨벤션</a>
-🕸<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/Git-전략"> Git 전략</a>
+📚<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/사용-라이브러리와-이유"> 사용 라이브러리와 이유</a><br>
+🔡<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/코드-컨벤션"> 코드 컨벤션</a><br>
+🕸<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/Git-전략"> Git 전략</a><br>
 
 <h2>팀 문서</h2>
-🏰<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/그라운드-룰"> 그라운드룰</a>
-📜<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/회의록"> 회의록</a>
+🏰<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/그라운드-룰"> 그라운드룰</a><br>
+📜<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/회의록"> 회의록</a><br>
 
