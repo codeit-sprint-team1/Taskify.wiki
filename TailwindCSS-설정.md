@@ -32,6 +32,9 @@ const config: Config = {
 ### 주의사항
 - extends 안에 넣기. 그렇지 않으면 모든 기본 색상을 커스텀 색상이 덮어 써 기본 색상 사용이 불가하다.
 - 변수를 사용해서 속성값을 넣을때는 속성명-속성값 함께 묶어서 사용하기.
+
+<br>
+
 ## 반응형 구현하기
 ### breakpoints 설정하기
 ```ts
@@ -57,6 +60,9 @@ const config: Config = {
 //min, max 모두 설정할 경우
 <div className="flex tablet:flex-col"/> (O)
 ```
+
+<br>
+
 ## 새로운 단위 설정하기 - 'pxr'
 ### 겪은문제
 - 사이즈를 설정하는 것에 너무 많은 시간이 들어갔다. 이 문제를 해결하기 위해 px값을 입력하면 rem으로 자동 변환해주는 pxr 단위를 도입했다.
