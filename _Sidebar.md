@@ -1,5 +1,5 @@
 <h2>Introduction</h2>
-⭐️<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/프로젝트-정보"> 프로젝트 정보</a><br>
+⭐️<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/Home"> 프로젝트 정보</a><br>
 👨‍👨‍👧‍👧<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/멤버-소개"> 멤버 소개</a><br>
 💻 <a href="https://github.com/codeit-sprint-team1/Taskify/wiki/기술-스택"> 기술 스택</a><br>
 
