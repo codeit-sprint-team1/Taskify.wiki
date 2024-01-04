@@ -1,6 +1,7 @@
 <h2>Introduction</h2>
 ⭐️<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/Taskify-소개"> Taskify 소개</a><br>
 👨‍👨‍👧‍👧<a href="https://github.com/codeit-sprint-team1/Taskify/wiki#멤버-소개"> 멤버 소개</a><br>
+💻 <a href="https://github.com/codeit-sprint-team1/Taskify/wiki#기술-스택"> 기술 스택</a><br>
 
 <h2>개발 문서</h2>
 📚<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/사용-라이브러리와-이유"> 사용 라이브러리와 이유</a><br>
