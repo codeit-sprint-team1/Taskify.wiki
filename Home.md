@@ -6,4 +6,5 @@
 > 2023.12.18 ~ 2024.1.5
 
 ## 배포 주소
-https://taski-fy.vercel.app/
+
+### <a href="https://taski-fy.vercel.app/" target="_blank">Taskify</a>
